@@ -15,6 +15,18 @@
 
 **Under Construction**
 
+## Multi Tasking Kernel Branch (0.2.x)
+|System|ROM Tested|Windows Builds|Linux Builds|
+|------|----------|--------------|------------|
+|C64   |    No    |     Yes      |   No       |
+
+## Boot Strap Branch (0.1.x)
+|System|ROM Tested|Windows Builds|Linux Builds|
+|------|----------|--------------|------------|
+|C64   |    No    |     Yes      |   No       |
+
+
+
 # Project Overview
 
 My first home computer was a Commodore 64 and when it came to programming I am basically self taught. I was 12 with no access to online forums or local clubs, the 1980s was not as connected as we are today.  Books and magazines were limited to me so word of mouth through friends and school mates plus trial and error was all I had. However the doors really kicked open when I got a 300 baud modem for Christmas in 1986.   
