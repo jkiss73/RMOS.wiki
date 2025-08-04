@@ -30,11 +30,11 @@ Four decades later I aked myself a question. "If I knew then what I know now wha
 5. Teach about the good old days of 8 bit home computers.                 
 
 Q. Who are the target users for this software.   
-A. Retro 8-bit computer enthusiasts, old and new.   
+A. 8-bit computer enthusiasts, old and new.   
 
 ## Develop a communication system
  
-*Lets get real!*. These 8-bit retro computers primarily had serial interfaces to access the outside world and XTC will be limited to this perhipheral type. Over long distances modems, 300/1200 baud, was the only way to connect with each other and the primary reason was to "share" ;) files. **Bullentin Board Systems** (BBS) was the best way to automate the hosting end but at the end of the day these were only single user access systems. I will never forget dialing my favorite BBS over and over again for hours and getting nothing but the dreaded "busy tone". Supporting a multi-user access system is a worthy goal for this project.  
+*Lets get real!*. These 8-bit retro computers primarily had serial interfaces to access the outside world and XTC will be limited to this peripheral type. Over long distances modems, 300/1200 baud, was the only way to connect with each other and the primary reason was to "share" ;) files. **Bulletin Board Systems** (BBS) was the best way to automate the hosting end but at the end of the day these were only single user access systems. I will never forget dialing my favorite BBS over and over again for hours and getting nothing but the dreaded "busy tone". Supporting a multi-user access system is a worthy goal for this project.  
 
 I don't envision the final solution as hosting a simple HTTP or FTP server. This has probably already been done and doesn't add anything special to honor these 8-bit work horses. Command Line Interfaces (CLI) was the only way to interact except if you were lucky enough to have something like GEOS. Unless you are in IT, especially engaged with server management, CLI is a foreign concept to most users. However these machines were built with text in mind and should stick to it. This is acceptable since this project's target users are other 8-bit retro enthusiasts. Also, to interface to non Commodore computers we should leave behind the CBM ASCII, aka PETSCII, and any other proprietary character and use Standard ASCII.
 
@@ -42,9 +42,9 @@ I don't envision the final solution as hosting a simple HTTP or FTP server. This
 
 Wouldn't it be cool to save a file while processing the next incoming connection?
 
-The 65xx processor and if the soltuion is coded corrected will support multi-tasking with context switch resolution dependant on the main system interrupt. A challenge will be managing the tasks stack for for rentrant code on the available 255 bytes. Note, the 65xx does not have a Memory Management Unit (MMU) meaning all applications including the operating system will be under a flat unprotected memory model. This means application will have to ensure they stay within it's own execution memory segment.  To support multi-tasking all OS system calls (SYSCALLS) will need to be protected against multiple entries.       
+The 65xx processor and if the solution is coded corrected will support multi-tasking with context switch resolution dependent on the main system interrupt. A challenge will be managing the tasks stack for for reentrant code on the available 255 bytes. Note, the 65xx does not have a Memory Management Unit (MMU) meaning all applications including the operating system will be under a flat unprotected memory model. This means application will have to ensure they stay within it's own execution memory segment.  To support multi-tasking all OS system calls (SYSCALLS) will need to be protected against multiple entries.       
 
-Including a kernel timer subsystem with a callback to applications on expiry would be another worthy feature. Timer resolution will be dependant on the main system interrupt which is roughly 16ms.     
+Including a kernel timer subsystem with a callback to applications on expiry would be another worthy feature. Timer resolution will be dependent on the main system interrupt which is roughly 16ms.     
 
 ## Separate releases as re-useable modules
 **Under Construction**
@@ -59,7 +59,7 @@ Imagine a computer where you never had to upgrade the operating system again. It
 # License
 The license for this project is the BSD 3-clause license. See the LICENSE file in the projects root directory.
 
-Sticking to one of the goals for this project is to teach those that want to learn about these amazing machines from the 1980s. Nobody is going to get rich on releaseing new software for a 40+ years old 8-bit personal computer. Learn and just have fun!
+Sticking to one of the goals for this project is to teach those that want to learn about these amazing machines from the 1980s. Nobody is going to get rich creating new software for a 40+ years old 8-bit personal computer. Learn and just have fun!
 
 # Development Roadmap
 **Under Construction**
@@ -74,7 +74,7 @@ Sticking to one of the goals for this project is to teach those that want to lea
 
 *Not necessary but ***C64 Studio*** is a great tool to assist debugging bits of assembly code*  
 
-Host development system: MS-Windows (10/11) , comming soon Linux (Ubuntu)  
+Host development system: MS-Windows (10/11) , coming soon Linux (Ubuntu)  
 
 # Building and Executing
 
