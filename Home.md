@@ -31,7 +31,7 @@
 
 My first home computer was a Commodore 64 and when it came to programming I am basically self taught. I was 12 with no access to online forums or local clubs, the 1980s was not as connected as we are today.  Books and magazines were limited to me so word of mouth through friends and school mates plus trial and error was all I had. However the doors really kicked open when I got a 300 baud modem for Christmas in 1986.   
 
-Four decades later I aked myself a question. "If I knew then what I know now what would I do?"
+Four decades later I asked myself a question. "If I knew then what I know now what would I do?"
 
 # Project Goals
 
@@ -46,7 +46,7 @@ A. 8-bit computer enthusiasts, old and new.
 
 ## Develop a communication system
  
-*Lets get real!*. These 8-bit retro computers primarily had serial interfaces to access the outside world and XTC will be limited to this peripheral type. Over long distances modems, 300/1200 baud, was the only way to connect with each other and the primary reason was to "share" ;) files. **Bulletin Board Systems** (BBS) was the best way to automate the hosting end but at the end of the day these were only single user access systems. I will never forget dialing my favorite BBS over and over again for hours and getting nothing but the dreaded "busy tone". Supporting a multi-user access system is a worthy goal for this project.  
+*Lets get real!*. These 8-bit retro computers primarily had serial interfaces to access the outside world and RMOS will be limited to this peripheral type. Over long distances modems, 300/1200 baud, was the only way to connect with each other and the primary reason was to "share" ;) files. **Bulletin Board Systems** (BBS) was the best way to automate the hosting end but at the end of the day these were only single user access systems. I will never forget dialing my favorite BBS over and over again for hours and getting nothing but the dreaded "busy tone". Supporting a multi-user access system is a worthy goal for this project.  
 
 I don't envision the final solution as hosting a simple HTTP or FTP server. This has probably already been done and doesn't add anything special to honor these 8-bit work horses. Command Line Interfaces (CLI) was the only way to interact except if you were lucky enough to have something like GEOS. Unless you are in IT, especially engaged with server management, CLI is a foreign concept to most users. However these machines were built with text in mind and should stick to it. This is acceptable since this project's target users are other 8-bit retro enthusiasts. Also, to interface to non Commodore computers we should leave behind the CBM ASCII, aka PETSCII, and any other proprietary character and use Standard ASCII.
 
