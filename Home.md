@@ -58,27 +58,28 @@ The license for this project is the BSD 3-clause license. See the LICENSE file i
    4. GNU Make
 
 ## TOOLCHAIN VERSION 0.1.0
-|Tool  |Version   | ??   |   ??|
-|------|----------|------|-----|
-|CC65  |    No    |  ??  |  ??  |
-|BASH  |    No    |  ??  |  ??  |
-|Python |    No    |  ??  |  ??  |
-|GNU Make|    No    |  ??  |  ??  |
 
-    
-Test Tools
-    VICE 3.10 (min)
+Supported Build Host : Windows 10 or Windows 11
+|Tool  |Version   | 
+|------|----------|
+|CC65  |01/28/2026 snapshot|
+|Bash  |    5.2|  
+|Python |    3.13|
+|GNU Make|    4.2 |  
+|VICE|    3.10|  
 
-Dev Enviornement 
-    Git
-    
-    IDE - Whatever you want or
-
-   VSCode
-     Extensions Draw.io, 
-                Makefile Tools, 
-                VS64,
-                C/C++ IntelliSense, debugging, and code browsing
+# Supporting 
+           Release 0.2.0
+               - librt-64.lib   - CC65 Runtime Library for the C64
+               - GNU Makefile (Windows)
+               - CC64 January 28 2026 snapshot for Windows
+                         
+            Visual Code 
+                Extensions 
+                    Makefile Tools 0.12.17
+                    Draw.io Integration 1.9.0
+                    VS64 2.6.2
+                Task File 
 
 
 Host development system: MS-Windows (10/11) , coming soon Linux (Ubuntu)  
