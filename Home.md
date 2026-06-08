@@ -52,25 +52,34 @@ The license for this project is the BSD 3-clause license. See the LICENSE file i
 
 
 # Tool Chain
-   1. CC65 toolchain  January 30 2026
-   2. bash 
-   3. python
-   4. GNU Make
+ 
 
 ## TOOLCHAIN VERSION 0.1.0
 
 Supported Build Host : Windows 10 or Windows 11
+  Note: Building should also be successful under any of the Linux Distributions or Macs. Just hasn't been tested
+
+
+Building and testing was performed on a Windows 10 machine using the below tools and versions. 
+
+
 |Tool  |Version   | 
 |------|----------|
-|CC65  |01/28/2026 snapshot|
+|CC65  |01/28/2026 snapshot*|
 |Bash  |    5.2|  
 |Python |    3.13|
-|GNU Make|    4.2 |  
+|GNU Make|    4.2|  
 |VICE|    3.10|  
+*Will not build if using earlier version
 
-# Supporting 
+#Libc Runtime
+
+[RM-lib| 0.1.0|
+
+
+### Supporting 
            Release 0.2.0
-               - librt-64.lib   - CC65 Runtime Library for the C64
+               - libc-rt.lib   - CC65 Generic Runtime Library for RetroMod C64
                - GNU Makefile (Windows)
                - CC64 January 28 2026 snapshot for Windows
                          
