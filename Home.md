@@ -23,7 +23,7 @@
 
 
 | Task | Status Code | Visual Indicator |
-| :--- | :---: | :---: |
+| :--- | :--- | :---: |
 | Feature A | `🟢 Done` | `#238636` |
 | Feature B | `🟡 Pending` | `rgb(210, 153, 34)` |
 | Feature C | `🔴 Failed` | `hsl(0, 85%, 60%)` |
