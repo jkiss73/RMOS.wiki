@@ -52,8 +52,9 @@ Building and testing performed under Windows 10 using the below tools and versio
  CC65 is a cross compiler for the 65xx processors which provides; assembler, c-compiler, linker and archiver. 
 
  CC65 is an opensource project which no longer provides released versions. However there are daily builds available from their github site. 
- [Documentation is located here](https://cc65.github.io/doc/) 
- [Github](https://github.com/cc65/cc65)  - For a link to the latest daily snapshot for either Linux or Windows see the README at the very bottom.  
+
+ * [Documentation is located here](https://cc65.github.io/doc/) 
+ * [Github](https://github.com/cc65/cc65)  - For a link to the latest daily snapshot for either Linux or Windows see the README at the very bottom.  
 
 ## Bash
 
