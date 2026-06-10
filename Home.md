@@ -2,7 +2,6 @@
  
 **Table of Contents**\
 [Project Status](#Project-Status)\
-[Project Goals](#Project-Goals)\
 [License](#License)\
 [Development Roadmap](#Development-Roadmap)\
 [Highlevel Design](#Highlevel-Design)\
@@ -15,10 +14,12 @@
 
 **Under Construction**
 
-## Main (branch main)
-|System|ROM Tested|Windows Builds|Linux Builds|
-|------|----------|--------------|------------|
-|C64   |    No    |     Yes      |   No       |
+## Production (branch main)
+|Status        |Version   |Date    |targets|
+|--------------|------- -|----------|------------|
+|In Development|0.3.0    |          |c64         |
+|Released      |0.2.0    |06/07/2026|c64         |
+|Released      |0.1.0    |09/01/2025|c64         |
 
 ## Boot Strap (Branch 0.1.x)
 |System|ROM Tested|Windows Builds|Linux Builds|
