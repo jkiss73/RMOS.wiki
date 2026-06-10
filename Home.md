@@ -17,13 +17,13 @@
 ## Production (branch main)
 |Status        |Version  |Date      |Targets     |
 |--------------|---------|----------|------------|
-|In Development|0.3.0    |          |c64         |
-|Released      |0.2.0    |06/07/2026|c64         |
-|Released      |0.1.0    |09/01/2025|c64         |
+|🟡|0.3.0    |          |c64         |
+|🟢|0.2.0    |06/07/2026|c64         |
+|🟢|0.1.0    |09/01/2025|c64         |
 
 
 | Task | Status Code | Visual Indicator |
-| :--- | :--- | :---: |
+| :--- | --- | :---: |
 | Feature A | `🟢 Done` | `#238636` |
 | Feature B | `🟡 Pending` | `rgb(210, 153, 34)` |
 | Feature C | `🔴 Failed` | `hsl(0, 85%, 60%)` |
