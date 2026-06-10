@@ -60,12 +60,15 @@ Building and testing performed under Windows 10 using the below tools and versio
    Bash is required no matter the host operating system. Bash is part of the build system to simplify the file management. 
 
 ## GNU Make
+   Make executes the Makefiles located within the build system.  
 
 ## Python
+   Python is used to generate source and header files during the build process. All python source is located under the /tools folder. 
 
 ## VICE
+   VICE is a Commodore emulator.  It is used for virtual testing builds for the C64 target. Future targets include the VIC20 and C128.  
 
-
+ * [VICE Home Page](https://vice-emu.sourceforge.io/)  
 
 
 ### Supporting 
