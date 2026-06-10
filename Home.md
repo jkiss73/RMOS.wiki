@@ -8,7 +8,6 @@
 [License](#License)\
 [Resources](#Resources)
 
-
 # Project Status
 
 ## Production (branch main)
@@ -57,7 +56,9 @@ Building and testing performed under Windows 10 using the below tools and versio
  * [Github](https://github.com/cc65/cc65)  - For a link to the latest daily snapshot for either Linux or Windows see the README at the very bottom.  
 
 ## Bash
-   Bash is required no matter the host operating system. Bash is part of the build system to simplify the file management. 
+   Bash is required no matter the host operating system. Bash is part of the build system to simplify file management. 
+
+   Bash doesn't come natively for MS Windows, however if you install Git for MS Windows, you have the option to install Bash.
 
 ## GNU Make
    Make executes the Makefiles located within the build system.  
