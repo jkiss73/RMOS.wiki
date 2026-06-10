@@ -20,7 +20,7 @@
 |In Development|0.3.0    |          |c64         |
 |Released      |0.2.0    |06/07/2026|c64         |
 |Released      |0.1.0    |09/01/2025|c64         |
-|#238636|0.1.0    |09/01/2025|c64         |
+| 🔴 |0.1.0    |09/01/2025|c64         |
 
 ## Boot Strap (Branch 0.1.x)
 |System|ROM Tested|Windows Builds|Linux Builds|
