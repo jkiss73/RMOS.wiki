@@ -4,7 +4,7 @@
 [Project Status](#Project-Status)\
 [Roadmap](#Roadmap)\
 [Tool Chain](#Tool-Chain)\
-[Building and Executing](#Building-and-Executing)\
+[Build System](#Build-System)\
 [License](#License)\
 [Resources](#Resources)
 
@@ -32,8 +32,7 @@ Supported Build Host : Windows 10 or Windows 11
   Note: Building should also be successful under any of the Linux Distributions or Macs. Just hasn't been tested
 
 
-Building and testing was performed on a Windows 10 machine using the below tools and versions. 
-
+Building and testing performed under Windows 10 using the below tools and versions. 
 
 |Tool  |Version   | 
 |------|----------|
@@ -45,9 +44,26 @@ Building and testing was performed on a Windows 10 machine using the below tools
 
 *Will not build if using earlier version
 
-#Libc Runtime
+###Libc Runtime
 
-[RM-lib| 0.1.0|
+# Tool Description
+
+## CC65
+ CC65 is a cross compiler for the 65xx processors which provides; assembler, c-compiler, linker and archiver. 
+
+ CC65 is an opensource project which no longer provides released versions. However there are daily builds available from their github site. 
+ [Documentation is located here](https://cc65.github.io/doc/) 
+ [Github](https://github.com/cc65/cc65)  - For a link to the latest daily snapshot for either Linux or Windows see the README at the very bottom.  
+
+## Bash
+
+## GNU Make
+
+## Python
+
+## VICE
+
+
 
 
 ### Supporting 
@@ -66,23 +82,18 @@ Building and testing was performed on a Windows 10 machine using the below tools
 
 Host development system: MS-Windows (10/11) , coming soon Linux (Ubuntu)  
 
-# Building and Executing
+# Build System
 
+## Make System
 
-## How to build
-
-Currently only the C64 is supported. 
+   
 
 ## Windows 10/11
 
 ### Building
-Install the toolchain, add the directory to your   
-Checkout the code
-Change directory to the project and go into the "kernel" folder.
-Type make. 
 
 ### Execute on VICE 
-GTK3VICE-3.8-win64\bin\x64sc.exe -kernal kernel.bin
+GTK3VICE-3.8-win64\bin\x64sc.exe -kernal kernel.rom
 
 ## Execute on Target
 
