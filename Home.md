@@ -2,17 +2,14 @@
  
 **Table of Contents**\
 [Project Status](#Project-Status)\
-[License](#License)\
-[Development Roadmap](#Development-Roadmap)\
-[Highlevel Design](#Highlevel-Design)\
-[Development Tools](#Development-Tools)\
+[Roadmap](#Roadmap)\
+[Tool Chain](#Tool-Chain)\
 [Building and Executing](#Building-and-Executing)\
+[License](#License)\
 [Resources](#Resources)
 
 
 # Project Status
-
-**Under Construction**
 
 ## Production (branch main)
 |Status        |Version  |Date      |Targets     |
@@ -21,41 +18,10 @@
 |🟢|0.2.0    |06/07/2026|c64         |
 |🟢|0.1.0    |09/01/2025|c64         |
 
-|Color|Description|
-|--------------|---------|
-|🟢| Completed|
-|🟡| In Progress|
-|🔴 |Not Started|
+🟢 Complete 🟡 In Progress 🔴 Not Started
 
-🟢 Complete 🔴 Not Started
-
-| Task | Status Code | Visual Indicator |
-| :--- | --- | :---: |
-| Feature A | `🟢 Done` | `#238636` |
-| Feature B | `🟡 Pending` | `rgb(210, 153, 34)` |
-| Feature C | `🔴 Failed` | `hsl(0, 85%, 60%)` |
-
-
-## Boot Strap (Branch 0.1.x)
-|System|ROM Tested|Windows Builds|Linux Builds|
-|------|----------|--------------|------------|
-|C64   |    No    |     Yes      |   No       |
-
-
-
-# Project Overview
-
-
-
-# License
-The license for this project is the BSD 3-clause license. See the LICENSE file in the projects root directory.
-
-# Development Roadmap
+# Roadmap
 **Under Construction**
-
-# Highlevel Design
-**Under Construction**
-
 
 # Tool Chain
  
@@ -118,6 +84,10 @@ Type make.
 GTK3VICE-3.8-win64\bin\x64sc.exe -kernal kernel.bin
 
 ## Execute on Target
+
+# License
+The license for this project is the BSD 3-clause license. See the LICENSE file in the projects root directory.
+
 
 # Resources
 **Under Construction**
