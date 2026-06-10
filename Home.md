@@ -15,12 +15,12 @@
 
 **Under Construction**
 
-## Multi Tasking Kernel Branch (0.2.x)
+## Main (branch main)
 |System|ROM Tested|Windows Builds|Linux Builds|
 |------|----------|--------------|------------|
 |C64   |    No    |     Yes      |   No       |
 
-## Boot Strap Branch (0.1.x)
+## Boot Strap (Branch 0.1.x)
 |System|ROM Tested|Windows Builds|Linux Builds|
 |------|----------|--------------|------------|
 |C64   |    No    |     Yes      |   No       |
@@ -30,16 +30,6 @@
 # Project Overview
 
 
-# Project Goals
-
-1. Create a multi-tasking operating system.
-2. Supports several 65xx based computers.
-
-## Create a multi-tasking operating system
-
-
-## Supports several 65xx based computers
-**Under Construction**
 
 # License
 The license for this project is the BSD 3-clause license. See the LICENSE file in the projects root directory.
