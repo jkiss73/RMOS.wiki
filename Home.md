@@ -26,7 +26,7 @@
 # Tool Chain
  
 
-## TOOLCHAIN VERSION 0.1.0
+## Toolchain v0.1.0
 
 Supported Build Host : Windows 10 or Windows 11
   Note: Building should also be successful under any of the Linux Distributions or Macs. Just hasn't been tested
@@ -42,6 +42,7 @@ Building and testing was performed on a Windows 10 machine using the below tools
 |Python |    3.13|
 |GNU Make|    4.2|  
 |VICE|    3.10|  
+
 *Will not build if using earlier version
 
 #Libc Runtime
