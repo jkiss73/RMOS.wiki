@@ -53,10 +53,11 @@ Building and testing performed under Windows 10 using the below tools and versio
 
  CC65 is an opensource project which no longer provides released versions. However there are daily builds available from their github site. 
 
- * [Documentation is located here](https://cc65.github.io/doc/) 
+ * [cc65.github.io](https://cc65.github.io/doc/) CC65 documentation
  * [Github](https://github.com/cc65/cc65)  - For a link to the latest daily snapshot for either Linux or Windows see the README at the very bottom.  
 
 ## Bash
+   Bash is required no matter the host operating system. Bash is part of the build system to simplify the file management. 
 
 ## GNU Make
 
