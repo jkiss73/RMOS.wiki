@@ -1,4 +1,4 @@
-# **R**etro **M**od **O**perating **S**ystem (RMOS) for 8bit Computers
+# **R**etro-**M**od **O**perating **S**ystem (RMOS) for 8bit Computers
  
 **Table of Contents**\
 [Project Status](#Project-Status)\
@@ -12,11 +12,11 @@
 # Project Status
 
 ## Production (branch main)
-|Status        |Version  |Date      |Targets     |
-|--------------|---------|----------|------------|
-|🟡|0.3.0    |          |c64         |
-|🟢|0.2.0    |06/07/2026|c64         |
-|🟢|0.1.0    |09/01/2025|c64         |
+|Status        |Version  |Release Date |Release Notes|
+|--------------|---------|-------------|-------------|
+|🟡|0.3.0    |          | |
+|🟢|0.2.0    |06/07/2026| [Click](https://github.com/jkiss73/RMOS/releases/tag/release_0_2_0) |
+|🟢|0.1.0    |09/01/2025| [Click](https://github.com/jkiss73/RMOS/releases/tag/release_0_1_0)|
 
 🟢 Complete 🟡 In Progress 🔴 Not Started
 
