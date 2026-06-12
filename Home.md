@@ -26,9 +26,14 @@
 # Getting Started
 For v0.2.x  
    1. Setup the development environment by installing the toolchain
-   2. Download the source code
-   3. 
-
+   2. Download the RMOS source code
+   3. Download CC65 C Runtime Library for RMOS and copy to the RMOS /lib directory
+   4. Build the project
+        - go to the top of the RMOS source directory and type 'make' 
+        - to clean up after a build, this removes all binary files type 'make build-clean'
+   5. Modifying the example user level C application 
+        - source is located src/apps/example/c64/test.c
+      
 
 # Tool Chain
  
