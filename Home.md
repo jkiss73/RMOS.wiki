@@ -92,13 +92,26 @@ RMOS build system is included as part of the source distribution. Checkout the r
 
 ![Top Level Source](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_toplevel.JPG)
 
-|folder|description|
+
+![Top Level Source](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_toplevel_afterbuild.JPG)
+
+
+
+|Folder|Description|
 |:------|----------|
+|build| Created during a build, contains all generated binary files|
 |config|Build configuration files, included by the Makefiles |
-|docs|Project documenation and images|
-|include|Header files for C and assembly source|
-|src|Source code for kernel, libraries, applications etc...|
+|docs|Project documentation and images|
+|include|Public header & include files for C and assembly source|
+|lib|Supporting libraries during the build|
+|src|Source code for the project, ex. kernel, libraries, applications etc...|
 |tools|Scripts used by the build system during a build|
+
+|Files|Description|
+|:------|----------|
+|change.log| Release change containing update for the latest release|
+|license.txt|Project license description |
+|Makefile.mak|Main makefile to build RMOS for all targets|
 
 
 ## Make System
