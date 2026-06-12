@@ -88,17 +88,28 @@ Building and testing performed under Windows 10 using the below tools and versio
 
 # Build System
 
-## Make System
+RMOS build system is included as part of the source distribution. Checkout the repository and install the toolchain and you have everything to build. 
+
 ![Top Level Source](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_toplevel.JPG)
 
-![Source Folder](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_sourcedir.JPG)
+|folder|description|
+|:------|----------|
+|config|Build configuration files, included by the Makefiles |
+|docs|Project documenation and images|
+|include|Header files for C and assembly source|
+|src|Source code for kernel, libraries, applications etc...|
+|tools|Scripts used by the build system during a build|
 
 
+## Make System
 
 
 ## Windows 10/11
 
 ### Building
+
+![Source Folder](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_sourcedir.JPG)
+
 
 ### Execute on VICE 
 GTK3VICE-3.8-win64\bin\x64sc.exe -kernal kernel.rom
