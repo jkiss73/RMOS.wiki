@@ -2,6 +2,7 @@
  
 **Table of Contents**\
 [Project Status](#Project-Status)\
+[Getting Started](## Getting-Started)\
 [Roadmap](#Roadmap)\
 [Tool Chain](#Tool-Chain)\
 [Build System](#Build-System)\
@@ -21,6 +22,8 @@
 
 # Roadmap
 **Under Construction**
+
+# Getting Started
 
 # Tool Chain
  
