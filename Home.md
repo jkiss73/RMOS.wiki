@@ -2,7 +2,7 @@
  
 **Table of Contents**\
 [Project Status](#Project-Status)\
-[Getting Started](## Getting-Started)\
+[Getting Started](#Getting-Started)\
 [Roadmap](#Roadmap)\
 [Tool Chain](#Tool-Chain)\
 [Build System](#Build-System)\
@@ -24,6 +24,11 @@
 **Under Construction**
 
 # Getting Started
+For v0.2.x  
+   1. Setup the development environment by installing the toolchain
+   2. Download the source code
+   3. 
+
 
 # Tool Chain
  
@@ -36,13 +41,13 @@ Supported Build Host : Windows 10 or Windows 11
 
 Building and testing performed under Windows 10 using the below tools and versions. 
 
-|Tool  |Version   | 
-|:------|----------|
-|CC65  |01/28/2026 snapshot*|
-|Bash  |    5.2|  
-|Python |    3.13|
-|GNU Make|    4.2|  
-|VICE|    3.10|  
+|Tool  |Version   | Windows Link |
+|:------|----------| ----------|
+|CC65  |01/28/2026 snapshot*| [Github](https://github.com/cc65/cc65)|
+|Bash  |    5.2| [Come with Git package ](https://git-scm.com/install/windows) |
+|Python |    3.13| [D/L Page ](https://www.python.org/downloads/windows/)|
+|GNU Make|    4.2|  [D/L Page](https://ftp.gnu.org/gnu/make/)|
+|VICE|    3.10| [VICE Home Page](https://vice-emu.sourceforge.io/)  |
 
 *Will not build if using earlier version
 
