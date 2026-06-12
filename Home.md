@@ -89,8 +89,7 @@ Building and testing performed under Windows 10 using the below tools and versio
 # Build System
 
 ## Make System
-![alt](docs/images/src_toplevel.JPG)
-   
+[[https://github.com/jkis73/RMOS/docs/images/src_toplevel.JPG|alt=Top Level Source]]
 
 ## Windows 10/11
 
