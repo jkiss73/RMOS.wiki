@@ -46,7 +46,7 @@ Building and testing performed under Windows 10 using the below tools and versio
 |CC65  |01/28/2026 snapshot*| [Github](https://github.com/cc65/cc65)|
 |Bash  |    5.2| [Come with Git package ](https://git-scm.com/install/windows) |
 |Python |    3.13| [D/L Page ](https://www.python.org/downloads/windows/)|
-|GNU Make|    4.2|  [D/L Page](https://ftp.gnu.org/gnu/make/)|
+|GNU Make|    4.4.x|  [Equation DL](https://www.equation.com/servlet/equation.cmd?fa=make)|
 |VICE|    3.10| [VICE Home Page](https://vice-emu.sourceforge.io/)  |
 
 *Will not build if using earlier version
