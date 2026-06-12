@@ -86,27 +86,10 @@ Building and testing performed under Windows 10 using the below tools and versio
 
  * [VICE Home Page](https://vice-emu.sourceforge.io/)  
 
-
-### Supporting 
-           Release 0.2.0
-               - libc-rt.lib   - CC65 Generic Runtime Library for RetroMod C64
-               - GNU Makefile (Windows)
-               - CC64 January 28 2026 snapshot for Windows
-                         
-            Visual Code 
-                Extensions 
-                    Makefile Tools 0.12.17
-                    Draw.io Integration 1.9.0
-                    VS64 2.6.2
-                Task File 
-
-
-Host development system: MS-Windows (10/11) , coming soon Linux (Ubuntu)  
-
 # Build System
 
 ## Make System
-
+![alt](url)
    
 
 ## Windows 10/11
