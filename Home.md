@@ -91,12 +91,12 @@ Building and testing performed under Windows 10 using the below tools and versio
 RMOS build system is included as part of the source distribution. Checkout the repository and install the toolchain and you have everything to build. 
 
 
-**After checkout**
+**After checkout** the below is what the toplevel folder structure looks like. 
 
 ![Top Level Source](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_toplevel.JPG)
 
 
-**After a build**
+**After a build** the below is what the toplevel folder structure looks like. 
 
 ![Top Level Source](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_toplevel_afterbuild.JPG)
 
