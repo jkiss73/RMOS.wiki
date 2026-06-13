@@ -5,7 +5,7 @@
 [Getting Started](#Getting-Started)\
 [Roadmap](#Roadmap)\
 [Tool Chain](#Tool-Chain)\
-[Build System](#Build-System)\
+[Source & Build System](#Source-and-Build-System)\
 [License](#License)\
 [Resources](#Resources)
 
@@ -86,32 +86,34 @@ Building and testing performed under Windows 10 using the below tools and versio
 
  * [VICE Home Page](https://vice-emu.sourceforge.io/)  
 
-# Build System
+# Source and Build System
 
 RMOS build system is included as part of the source distribution. Checkout the repository and install the toolchain and you have everything to build. 
 
+
+**After checkout**
 ![Top Level Source](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_toplevel.JPG)
 
 
+**After a build**
+
 ![Top Level Source](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_toplevel_afterbuild.JPG)
-
-
 
 |Folder|Description|
 |:------|----------|
 |build| Created during a build, contains all generated binary files|
-|config|Build configuration files, included by the Makefiles |
-|docs|Project documentation and images|
-|include|Public header & include files for C and assembly source|
-|lib|Supporting libraries during the build|
-|src|Source code for the project, ex. kernel, libraries, applications etc...|
-|tools|Scripts used by the build system during a build|
+|config| Build configuration files, included by the Makefiles |
+|docs| Project documentation and images|
+|include| Public header & include files for C and assembly source|
+|lib| Supporting libraries  ex. CC64 C Runtime Library|
+|src| Source code for the project, ex. kernel, libraries, applications etc...|
+|tools| Scripts used by the build system during a build|
 
-|Files|Description|
+|Files| Description|
 |:------|----------|
 |change.log| Release change containing update for the latest release|
-|license.txt|Project license description |
-|Makefile.mak|Main makefile to build RMOS for all targets|
+|license.txt| Project license description |
+|Makefile.mak| Main Makefile to build RMOS for all targets|
 
 
 ## Make System
