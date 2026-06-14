@@ -21,7 +21,78 @@
 🟢 Complete 🟡 In Progress 🔴 Not Started
 
 # Roadmap
-**Under Construction**
+
+##System Release 0.3.0
+
+Objectives
+    - Load kernel and shell from C64 Basic 2.0
+    - Device manager and streaming buffers
+    - PAL monitor support 
+    - Libc - add printf and snprintf functions 
+    - C64 ShellDOS ROM prompt and cli processing
+    - Add build distribution for C64 
+    - CC65 Runtime Library for RMOS 65xx
+    - Kernel binary log    
+    - Event Manager 
+
+### Updates for C64 target
+    - Add supprt to Kernel and ShellOS images to be loaded from BASIC  
+    - D64 Distribution for BASIC Loader
+    - BASIC 2.0 loader for kernel and ShellOS 
+    - Update Example ROM
+    - PAL Support  
+    - Default VIC2 text mode is PETASCII
+    - Capture the RUNSTOP + CTRL keystroke for soft reboot 
+    - Kernel init, Before jumping to INIT ($A000), check for header otherwise kernel task runs 
+    = Console Driver improvements 
+  
+### Build System 0.2.0
+    - Build CC65 RMOS Runtime Library, fork from official gitlab
+    - Package Distribution build support added 
+    - Create python tool to convert ROM to PRG, if something doesn't exist already under CC65
+
+### LibC 0.2.0
+    - Device Manager support for console input/output
+    - Add hex support to printf
+    - Create snprintf function
+    - crt0 handler for context switching
+    - crt0 to handle exit, Free task ID
+    - Add header to crt0 for kernel init to recognize it's safe to jump.  
+
+### ShellOS 0.1.0
+    - Command Line Interface
+    - List processes
+    - kill processes
+    - root directory list
+    - enable/disable preemptive scheduler
+    - change text mode 
+    - read kernel binary log
+ 
+### Kernel 0.3.0
+    - Device Manager
+    - buffer/stream in $C000 - %CFFF
+    - Generate system defines to a assembly include and c header file 
+    - Change io_memory.s into a header file, each c64 device is an included file
+    - Event Manager   
+    - System Configuration
+             - Ex. Preemptive Sheduler Supported, Preemptive Schduler enabled, autoboot etc...
+    - Handle BRK condition 
+    - Have a jump location to start kernel from the basic bootloader  
+    - Binary log 
+    - Hardware Stack Manager (HWSM) - Dynamically allocates/deallocates hardware stack space to tasks. 
+
+
+
+## Version 2.0.0   - Future
+Objectives 
+    - Dynamic loader, relocatable binary applications  
+
+## Version 3.0.0   - Future 
+Objectives 
+    - Graphical User Interface
+
+
+
 
 # Getting Started
 For v0.2.x  
