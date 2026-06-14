@@ -18,7 +18,7 @@
 |🟢|0.2.0    |07/06/2026| [Click](https://github.com/jkiss73/RMOS/releases/tag/release_0_2_0) |
 |🟢|0.1.0    |01/09/2025| [Click](https://github.com/jkiss73/RMOS/releases/tag/release_0_1_0)|
 
-🟢 Complete 🟡 In Progress 🔴 Not Started
+🟢 Complete 🟡 In Progress 🔴 Planned, Not Started
 
 # Roadmap
 
