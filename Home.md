@@ -24,7 +24,7 @@
 
 ## System Release 0.3.0
 
-Supported Targets: C64
+**Supported Targets: C64**
 
 Objectives
 *  Load kernel and shell from C64 Basic 2.0
@@ -91,6 +91,50 @@ Objectives
     - Have a jump location to start kernel from the basic bootloader  
     - Binary log 
     - Hardware Stack Manager (HWSM) - Dynamically allocates/deallocates hardware stack space to tasks. 
+
+
+## System Release 0.4.0 - TBD
+
+**Supported Targets: C64**
+
+Objectives
+*  
+
+
+## System Release 0.5.0 - TBD
+
+**Supported Targets: C64, Ben Eater Boards**
+
+Objectives
+*  Add target support for Ben Eater 6502 project 
+
+## System Release 0.6.0 - TBD
+
+**Supported Targets: C64, Ben Eater Boards, Vic20**
+
+Objectives
+*  Add target support for Vic20
+
+## System Release 0.7.0 - TBD
+
+**Supported Targets: C64, Ben Eater Boards, Vic20, C128**
+
+Objectives
+*  Add target support for the C128
+
+## System Release 0.8.0 - Alpha Release - TBD
+
+**Supported Targets: C64, Ben Eater Boards, Vic20, C128**
+
+Objectives
+*  TBD
+
+## System Release 0.9.0 - Beta Release - TBD
+
+**Supported Targets: C64, Ben Eater Boards, Vic20, C128**
+
+Objectives
+*  TBD
 
 
 
