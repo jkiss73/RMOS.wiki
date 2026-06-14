@@ -24,6 +24,8 @@
 
 ## System Release 0.3.0
 
+Supported Targets: C64
+
 Objectives
 *  Load kernel and shell from C64 Basic 2.0
 *  Device manager and streaming buffers
@@ -34,6 +36,15 @@ Objectives
 *  CC65 Runtime Library for RMOS 65xx
 *  Kernel binary log
 *  Event Manager 
+
+|Module| Planned Version  |Updated|
+|--------------|---------|-------------|
+|Kernel |0.3.0    |yes| 
+|Build System|0.2.0    |Yes |
+|Libc|0.2.0    | Yes |
+|ShellOS|0.1.0    | Yes |
+|Toolchain|0.1.0    | No|
+
 
 ### Updates for C64 target
     - Add supprt to Kernel and ShellOS images to be loaded from BASIC  
