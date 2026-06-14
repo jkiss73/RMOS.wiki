@@ -98,7 +98,14 @@ Objectives
 **Supported Targets: C64**
 
 Objectives
-*  
+*  C64 IEC Bus and Filesystem Support
+*  ShellOS File Loader
+*  Kernel CIA#2 Serial Drivers  (C64)
+*  Kernel hard Timer support  
+*  Kernel GPIO driver for CIA#2 (C64)
+*  Kernel SID Sound Driver (C64)
+*  Kernel Watch Dog Driver (C64)
+*  Updates to Libc
 
 
 ## System Release 0.5.0 - TBD
@@ -107,6 +114,10 @@ Objectives
 
 Objectives
 *  Add target support for Ben Eater 6502 project 
+*  Kernel VIC-II driver update to support bitmap graphics 
+*  Kernel Date/Time support (C64)
+*  C64 Modem Driver 
+*  Updates to LibC
 
 ## System Release 0.6.0 - TBD
 
