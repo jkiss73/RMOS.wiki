@@ -25,15 +25,15 @@
 ## System Release 0.3.0
 
 Objectives
-    - Load kernel and shell from C64 Basic 2.0
-    - Device manager and streaming buffers
-    - PAL monitor support 
-    - Libc - add printf and snprintf functions 
-    - C64 ShellDOS ROM prompt and cli processing
-    - Add build distribution for C64 
-    - CC65 Runtime Library for RMOS 65xx
-    - Kernel binary log    
-    - Event Manager 
+*  Load kernel and shell from C64 Basic 2.0
+*  Device manager and streaming buffers
+*  C64 PAL monitor support 
+*  Add printf and snprintf functions to libc
+*  C64 ShellDOS ROM and cli processing
+*  Add build distribution for C64 
+*  CC65 Runtime Library for RMOS 65xx
+*  Kernel binary log
+*  Event Manager 
 
 ### Updates for C64 target
     - Add supprt to Kernel and ShellOS images to be loaded from BASIC  
