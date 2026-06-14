@@ -22,7 +22,7 @@
 
 # Roadmap
 
-##System Release 0.3.0
+## System Release 0.3.0
 
 Objectives
     - Load kernel and shell from C64 Basic 2.0
