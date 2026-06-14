@@ -22,7 +22,7 @@
 
 # Roadmap
 
-|Release| |Planned Date|
+|Release| Planned Date|
 |--------------|------------|
 |v0.3.0|February 2027| 
 |v0.4.0|TBD| 
