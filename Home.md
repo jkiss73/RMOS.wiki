@@ -14,7 +14,7 @@
 ## Production (branch main)
 |Status        |Version  |Release Date |Release Notes|
 |--------------|---------|-------------|-------------|
-|🟡|0.3.0    |          | |
+|🟡|0.3.0    |Feb 2027  |
 |🟢|0.2.0    |07/06/2026| [Click](https://github.com/jkiss73/RMOS/releases/tag/release_0_2_0) |
 |🟢|0.1.0    |01/09/2025| [Click](https://github.com/jkiss73/RMOS/releases/tag/release_0_1_0)|
 
