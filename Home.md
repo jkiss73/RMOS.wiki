@@ -60,7 +60,7 @@ Objectives
 
 ### Updates for C64 target
     - Add supprt to Kernel and ShellOS images to be loaded from BASIC  
-    - D64 Distribution for BASIC Loader
+    - D64 package with BASIC Loader
     - BASIC 2.0 loader for kernel and ShellOS 
     - Update Example ROM
     - PAL Support  
