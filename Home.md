@@ -3,9 +3,6 @@
 **Table of Contents**\
 [Project Status](#Project-Status)\
 [Getting Started](#Getting-Started)\
-[Roadmap](#Roadmap)\
-[Tool Chain](#Tool-Chain)\
-[Source & Build System](#Source-and-Build-System)\
 [License](#License)\
 [Resources](#Resources)
 
