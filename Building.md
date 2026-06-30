@@ -1,10 +1,8 @@
-Under construction
-
-Components
+**Under construction**
 
 The Retro-Mod Operating System is made up of the below components. 
 
-|Module |Short Description| 
+|Component|Short Description| 
 |:------|----------| 
 |Build System| Makefiles, scripts , toolchain, config files  |
 |Kernel| The heart of the operating system   |
