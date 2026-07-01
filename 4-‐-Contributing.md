@@ -1,4 +1,4 @@
-# Contributing to Retro-Mode OS
+# Contributing to Retro-Mod OS
 
 Thank you for your interest in contributing! This project is a dedicated space for learning the craft of low-resource systems engineering. 
 
