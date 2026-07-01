@@ -6,7 +6,7 @@
  
 **Table of Contents**\
 [Project Status](#Project-Status)\
-[Getting Started](#Getting-Started)\
+[Getting Started](#Building-the-Source)\
 [License](#License)\
 [Resources](#Resources)
 
@@ -21,16 +21,23 @@
 
 🟢 Complete 🟡 In Progress 🔴 Fully Planned, Not Started
 
-
-# Getting Started
-For v0.2.x  
-   1. Setup the development environment by installing the toolchain
+# Building the Source 
+For release v0.2.x  
+   1. Setup the development environment by installing the toolchain (v0.1.0)
+               - Install Python, CC65, Bash, GNU Makefile 
+               - Ensure the command line path include the folders where the GNU Makefile & Python binaries are located on your system. 
    2. Download the RMOS source code
+         - Either using Git or download it directly from GitHub. 
    3. Download CC65 C Runtime Library for RMOS and copy to the RMOS /lib directory
-   4. Build the project
-        - go to the top of the RMOS source directory and type 'make' 
-        - to clean up after a build, this removes all binary files type 'make build-clean'
-   5. Modifying the example user level C application 
+   4. Update the toolchain config file with the path to the CC Compiler
+        - TOOLCHAIN_PATH=C:\tools\CC65
+   5. Build the project
+        - Open Command line prompt and change directory to top of the RMOS source directory 
+        - Under MS Windows, execute the Bash shell. 
+        - Type 'make' 
+        - To clean up after a build, removes all binary files 
+              type 'make build-clean'
+   6. Modifying the example user level C application 
         - source is located src/apps/example/c64/test.c
       
 ## Toolchain v0.1.0
@@ -52,11 +59,14 @@ Building and testing performed under Windows 10 using the below tools and versio
 
 *Will not build if using earlier version
 
-
+  The RMOS C Runtime library can be re-created by anyone who already has the CC65 installed. Simply reuses the existing c64.lib library and removes the crt0.o file. 
+           - Under the CC65/lib folder, find c64.lib and copy it to RMOS/lib directory. 
+           - Rename the file from c64.lib to libc-rt.lib
+           - Remove the crt0.o file from the library 
+               type 'ar65 d libc-rt.lib crt0.o'
 
 # License
 The license for this project is the BSD 3-clause license. See the LICENSE file in the projects root directory.
-
 
 # Resources
 **Under Construction**
