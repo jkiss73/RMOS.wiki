@@ -40,7 +40,7 @@ Building and testing performed under Windows 10 using the below tools and versio
 |Tool  |Version   | Windows Link |
 |:------|----------| ----------|
 |CC65  |01/28/2026 snapshot*| [Github](https://github.com/cc65/cc65)|
-|CC65 C Runtime Library for RMOS C64|    0.1.0| TBD |
+|CC65 C Runtime Library for RMOS C64|    0.1.0| Included with RMOS 0.2.0|
 |Bash  |    5.2| [Come with Git package ](https://git-scm.com/install/windows) |
 |Python |    3.13| [D/L Page ](https://www.python.org/downloads/windows/)|
 |GNU Make|    4.4.x|  [Equation DL](https://www.equation.com/servlet/equation.cmd?fa=make)|
