@@ -1,5 +1,3 @@
-**Under construction**
-
 The Retro-Mod Operating System is made up of the below components. 
 
 |Component|Short Description| 
@@ -40,19 +38,3 @@ RMOS build system is included as part of the source distribution. Checkout the r
 |change.log| Release change containing update for the latest release|
 |license.txt| Project license description |
 |Makefile.mak| Main Makefile to build RMOS for all targets|
-
-
-## Make System
-
-
-## Windows 10/11
-
-### Building
-
-![Source Folder](https://github.com/jkiss73/RMOS/blob/main/docs/images/src_sourcedir.JPG)
-
-
-### Execute on VICE 
-GTK3VICE-3.8-win64\bin\x64sc.exe -kernal kernel.rom
-
-## Execute on Target
