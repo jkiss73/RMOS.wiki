@@ -24,8 +24,9 @@ We want your human intuition, your clever optimizations, and even your mistakes.
 When writing code for this repository, keep these constraints in mind:
 
 * **Zero Dependency:** Avoid pulling in external libraries unless absolutely necessary. Write logic from first principles.
-* **Memory Consciousness:** Avoid dynamic memory allocation (`malloc`/`new`) where static buffers or stack allocation can be used instead.
 * **Readability Over Cleverness:** Write code that is highly optimized but easily understood by another human. Document your optimizations using clear comments.
+* **No tabs:** Convert Tabs into 4 spaces .
+* **Source file naming**: All assembly source file extensions to be ".s".  The make system cleans up any source files with the *.asm extension as all C code is generated into assembly with this extension. 
 
 ---
 
