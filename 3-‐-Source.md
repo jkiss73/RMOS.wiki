@@ -9,7 +9,7 @@ The Retro-Mod Operating System is made up of the below components.
 |Libraries| RMOS C Library and libraries specific to one or more of the supported targets |
 |Test| Automated tests for the supported targets |
 
-# Source and Build System
+# Folder Structure 
 
 RMOS build system is included as part of the source distribution. Checkout the repository and install the toolchain and you have everything to build. 
 
@@ -25,10 +25,10 @@ RMOS build system is included as part of the source distribution. Checkout the r
 
 |Folder|Description|
 |:------|----------|
-|build| Created during a build, contains all generated binary files|
+|build| Created during a build, contains generated binary files under a target subfolder |
 |config| Build configuration files, included by the Makefiles |
 |docs| Project documentation and images|
-|include| Public header & include files for C and assembly source|
+|include| Public header & include files for C and assembly source, generated headers files under a target subfolder|
 |lib| Supporting libraries  ex. CC64 C Runtime Library|
 |src| Source code for the project, ex. kernel, libraries, applications etc...|
 |tools| Scripts used by the build system during a build|
