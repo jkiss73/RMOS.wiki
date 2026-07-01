@@ -1,4 +1,8 @@
+<img src="https://github.com/jkiss73/RMOS/blob/main/docs/images/retro-mod-logo.png" width="300">
+
 # **R**etro-**M**od **O**perating **S**ystem (RMOS) 
+
+
  
 **Table of Contents**\
 [Project Status](#Project-Status)\
